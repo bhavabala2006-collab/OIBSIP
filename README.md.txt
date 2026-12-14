@@ -1,71 +1,94 @@
-Task 1 : Retail Sales Data Analysis – Exploratory Data Analysis (EDA)
+# Customer Segmentation Using Python
 
-~ Project Overview
-This project focuses on analysing retail sales data to understand sales trends, customer purchasing behaviour, and product category performance using Python.
+## Project Overview
+Customer Segmentation is a Data Analytics and Machine Learning project that groups customers based on their annual income and spending behaviour using the K-Means Clustering algorithm.
 
-~ Project Objectives
-- Analyse retail sales data.
-- Identify high-performing product categories.
-- Understand customer purchasing patterns.
-- Examine monthly and quarterly sales trends.
+The project helps businesses understand different customer groups and develop targeted marketing strategies.
+
+## Objectives
+- Analyse customer demographic information.
+- Explore annual income and spending patterns.
+- Perform Exploratory Data Analysis (EDA).
+- Apply K-Means Clustering.
+- Identify five distinct customer segments.
 - Generate meaningful business insights.
 
-~ Technologies Used
+## Technologies Used
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
+- Scikit-learn
 - Jupyter Notebook
 
-~ Dataset Description
-The dataset contains retail transaction information, including:
-- Transaction ID
-- Date
-- Customer ID
-- Gender
-- Age
-- Product Category
-- Quantity
-- Price per Unit
-- Total Amount
+## Dataset
+**Dataset:** Mall Customers Dataset
 
-~ Analysis Performed
-1. Daily Sales Analysis
-2. Monthly Sales Analysis
-3. Quarterly Sales Analysis
-4. Sales by Product Category
-5. Gender-wise Sales Analysis
-6. Age Group Analysis
-7. Quantity Sold Analysis
-8. Customer Spending Analysis
-9. Correlation Analysis
-10. Statistical Summary
+- Total records: 200
+- Total columns: 5
+- Features: CustomerID, Gender, Age, Annual Income and Spending Score.
 
-~ Key Findings
-- Electronics generated the highest revenue.
-- Clothing recorded the highest quantity sold.
-- CUST015 was the highest-spending customer.
-- May 2023 recorded the highest monthly sales.
-- Average transaction value was 456.00.
+## Project Workflow
+1. Data Loading
+2. Data Inspection
+3. Data Quality Analysis
+4. Exploratory Data Analysis
+5. Data Visualization
+6. Feature Selection
+7. Data Standardization
+8. Elbow Method
+9. K-Means Clustering
+10. Customer Segment Analysis
 
-~ Data Validation
-- Missing values: 0
-- Duplicate records: 0
+## Machine Learning Algorithm
+**K-Means Clustering**
 
-~ Business Recommendations
-- Maintain sufficient inventory for high-revenue categories.
-- Offer promotions for popular product categories.
-- Introduce customer loyalty programmes.
+The Elbow Method was used to select five clusters. Customers were grouped using Annual Income and Spending Score.
 
-~ Conclusion
-The project demonstrates how Python-based exploratory data analysis can identify retail sales trends and provide useful insights for business decision-making.
+## Customer Segments
 
-~ Project Structure
-- retail_sales_dataset.csv – Dataset
-- retail_sales_eda.ipynb – Analysis notebook
-- final_report.txt – Project report
-- README.md – Project documentation
+| Cluster | Customers | Segment |
+|---|---:|---|
+| 0 | 81 | Average Income – Average Spending |
+| 1 | 39 | High Income – High Spending |
+| 2 | 22 | Low Income – High Spending |
+| 3 | 35 | High Income – Low Spending |
+| 4 | 23 | Low Income – Low Spending |
 
-~ Author
-Retail Sales Data Analytics Internship task Project – Oasis Infobyte
+## Key Findings
+- The largest segment contains 81 customers.
+- High-income, high-spending customers form an important target group.
+- Low-income, high-spending customers show strong spending behaviour.
+- High-income, low-spending customers may respond to targeted promotions.
+
+## Expected Project Structure
+```text
+Customer-Segmentation-Using-Python/
+│
+├── data/
+│   └── Mall_Customers.csv
+│
+├── notebooks/
+│   └── customer_segmentation.ipynb
+│
+├── outputs/
+│   ├── charts/
+│   ├── customer_segments.csv
+│   └── cluster_summary.csv
+│
+├── models/
+│
+├── README.md
+├── Final_Report.md
+├── requirements.txt
+└── .gitignore
+```
+
+## Conclusion
+This project demonstrates how customer data can be analysed using Python and K-Means Clustering. The identified customer segments provide useful insights into customer behaviour and can support data-driven marketing decisions.
+
+---
+**Project Category:** Data Analytics / Customer Segmentation  
+**Algorithm:** K-Means Clustering  
+**Environment:** Jupyter Notebook
