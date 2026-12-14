@@ -1,0 +1,57 @@
+ RETAIL SALES DATA ANALYSIS – EDA
+
+ 1. Project Overview
+This project analyses retail sales data to understand sales trends, customer purchasing behaviour and product category performance using Python.
+
+ 2. Objective
+- Analyse retail sales performance.
+- Identify high-performing product categories.
+- Understand customer spending patterns.
+- Examine monthly and quarterly sales trends.
+- Generate business insights.
+
+ 3. Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+ 4. Data Cleaning
+- Converted Date column into datetime format.
+- Extracted Month and Quarter.
+- Created Age Group categories.
+- Checked missing values and duplicate records.
+
+Result: Zero missing values and zero duplicate records.
+
+ 5. Exploratory Data Analysis
+- Monthly Sales Analysis
+- Daily Sales Analysis
+- Quarterly Sales Analysis
+- Sales by Product Category
+- Sales by Gender
+- Sales by Age Group
+- Quantity Sold by Category
+- Customer Spending Analysis
+- Average Transaction Value
+- Correlation Analysis
+
+6. Key Business Insights
+1. Electronics generated the highest revenue.
+2. Clothing recorded the highest quantity sold.
+3. CUST015 had the highest total spending.
+4. May 2023 recorded the highest monthly sales.
+5. Average Transaction Value: 456.00.
+
+7. Business Recommendations
+1. Maintain sufficient stock of high-revenue products.
+2. Introduce promotional offers for popular categories.
+3. Implement customer loyalty programmes.
+
+8. Conclusion
+The project successfully analysed retail sales trends, customer behaviour and product performance using Python. The findings provide useful insights for better business decisions.
+
+9. Outcome
+Successfully completed an Exploratory Data Analysis project using Python and data visualization techniques.
